@@ -1,104 +1,358 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <title>Minha Empresa | Soluções Digitais</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova — Estúdio Digital</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <!-- HEADER -->
-  <header>
-    <img src="img/logo.png" alt="Logo da empresa" class="logo">
+<div class="grain"></div>
 
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Sobre</a>
-      <a href="#">Serviços</a>
-      <a href="#">Contato</a>
-    </nav>
+<!-- HEADER -->
+<header id="header">
+  <a href="#top" class="logo" aria-label="Nova — Estúdio Digital">
+    <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect x="1" y="1" width="32" height="32" rx="9" stroke="#FFC857" stroke-width="2"/>
+      <path d="M9 24V10L17 20L25 10V24" stroke="#FFC857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>nova<em>.studio</em></span>
+  </a>
 
-    <a href="https://wa.me/5511958561282" target="_blank">
-    <button>Fale Conosco</button>
-</a>
-  </header>
+  <nav id="nav">
+    <a href="#servicos">Serviços</a>
+    <a href="#processo">Processo</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#faq">Perguntas</a>
+  </nav>
+
+  <div class="header-actions">
+    <a href="https://wa.me/5511958561282" target="_blank" class="btn btn-primary">
+      <span>Fale conosco</span>
+    </a>
+    <button id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div id="mobileNav">
+  <a href="#servicos">Serviços</a>
+  <a href="#processo">Processo</a>
+  <a href="#projetos">Projetos</a>
+  <a href="#depoimentos">Depoimentos</a>
+  <a href="#faq">Perguntas</a>
+  <a href="https://wa.me/5511958561282" target="_blank" class="btn btn-primary">Fale conosco</a>
+</div>
+
+<main id="top">
 
   <!-- HERO -->
   <section class="hero">
+    <div class="hero-copy" data-reveal>
+      <span class="eyebrow">/// estúdio de sites &amp; produto digital</span>
+      <h1>Seu negócio ainda <span class="highlight">não tem</span><br> o site que merece.</h1>
+      <p class="lead">Projetamos, desenhamos e desenvolvemos sites rápidos, bonitos e que vendem — do briefing ao ar, em semanas, não meses.</p>
 
-    <div class="hero-text">
-      <h2>Crie seu site profissional</h2>
-      <p>Desenvolvemos soluções modernas para o seu negócio crescer na internet.</p>
-      <a href="https://wa.me/5511958561282" target="_blank">
-    <button>Começar Agora</button>
-      </a>
+      <div class="hero-ctas">
+        <a href="https://wa.me/5511958561282" target="_blank" class="btn btn-primary btn-lg">Pedir orçamento →</a>
+        <a href="#projetos" class="btn btn-ghost btn-lg">Ver projetos</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong data-counter="120">0</strong><span>sites entregues</span></div>
+        <div><strong data-counter="98">0</strong><span>% de clientes satisfeitos</span></div>
+        <div><strong data-counter="7">0</strong><span>dias, prazo médio*</span></div>
+      </div>
     </div>
 
-    <div class="hero-img">
-      <img src="img/imagem hero.png" alt="Imagem do projeto">
+    <div class="hero-visual" data-reveal>
+      <div class="browser-mock">
+        <div class="browser-bar">
+          <span></span><span></span><span></span>
+          <div class="browser-url">novaempresa.com.br</div>
+        </div>
+        <div class="browser-body">
+          <pre class="code-type"><code id="codeTyping"></code></pre>
+          <div class="render-preview" id="renderPreview">
+            <div class="rp-nav"><div class="rp-dot"></div><div class="rp-line"></div><div class="rp-line short"></div></div>
+            <div class="rp-hero"><div class="rp-block big"></div><div class="rp-block"></div><div class="rp-btn"></div></div>
+            <div class="rp-cards"><div class="rp-card"></div><div class="rp-card"></div><div class="rp-card"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-tag tag-1">✓ Responsivo</div>
+      <div class="floating-tag tag-2">⚡ Carregamento rápido</div>
     </div>
+  </section>
 
+  <p class="hero-footnote">*prazo médio para sites institucionais de até 6 páginas.</p>
+
+  <!-- LOGOS / MARQUEE -->
+  <section class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>SITES INSTITUCIONAIS</span><span>•</span><span>LANDING PAGES</span><span>•</span>
+      <span>E-COMMERCE</span><span>•</span><span>SEO TÉCNICO</span><span>•</span>
+      <span>DESIGN DE MARCA</span><span>•</span><span>MANUTENÇÃO</span><span>•</span>
+      <span>SITES INSTITUCIONAIS</span><span>•</span><span>LANDING PAGES</span><span>•</span>
+      <span>E-COMMERCE</span><span>•</span><span>SEO TÉCNICO</span><span>•</span>
+      <span>DESIGN DE MARCA</span><span>•</span><span>MANUTENÇÃO</span><span>•</span>
+    </div>
   </section>
 
   <!-- SERVIÇOS -->
-  <section class="services">
+  <section class="services" id="servicos">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">/// o que fazemos</span>
+      <h2>Um site nasce em camadas.<br>Nós cuidamos de cada uma.</h2>
+      <p class="lead">Cada projeto passa pelas mesmas quatro camadas — nenhuma pulada, nenhuma terceirizada.</p>
+    </div>
 
-    <h2>Nossos Serviços</h2>
+    <div class="stack">
 
-    <div class="cards">
-
-      <div class="card">
-        <h3>Criação de Sites</h3>
-        <p>Sites modernos e responsivos para seu negócio.</p>
+      <div class="stack-layer" data-reveal style="--i:0">
+        <div class="layer-index">Camada 01</div>
+        <div class="layer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 12L12 3L21 12M5 10V21H19V10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Estrutura</h3>
+        <p>Arquitetura de informação, mapa do site e conteúdo organizado para guiar o visitante até a ação certa.</p>
       </div>
 
-      <div class="card">
+      <div class="stack-layer" data-reveal style="--i:1">
+        <div class="layer-index">Camada 02</div>
+        <div class="layer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 010 18" stroke="currentColor" stroke-width="1.8"/></svg>
+        </div>
         <h3>Design</h3>
-        <p>Interfaces bonitas e fáceis de usar.</p>
+        <p>Identidade visual, tipografia e interface pensadas para a sua marca — nada de templates genéricos.</p>
       </div>
 
-      <div class="card">
-        <h3>SEO</h3>
-        <p>Seu site aparecendo no Google.</p>
+      <div class="stack-layer" data-reveal style="--i:2">
+        <div class="layer-index">Camada 03</div>
+        <div class="layer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M8 9l-5 3 5 3M16 9l5 3-5 3M13 5l-2 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Desenvolvimento</h3>
+        <p>Código limpo, rápido e responsivo — funciona em qualquer tela, do celular ao monitor ultrawide.</p>
+      </div>
+
+      <div class="stack-layer" data-reveal style="--i:3">
+        <div class="layer-index">Camada 04</div>
+        <div class="layer-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M11 2a9 9 0 109 9M11 2v9h9M11 2a9 9 0 019 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>SEO &amp; Performance</h3>
+        <p>Otimização para o Google e para velocidade — de nada adianta um site bonito que ninguém encontra.</p>
       </div>
 
     </div>
-
   </section>
 
-  
+  <!-- SOBRE / PROCESSO -->
+  <section class="process" id="processo">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">/// como trabalhamos</span>
+      <h2>Do briefing ao ar, sem enrolação.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" data-reveal style="--i:0">
+        <div class="timeline-num">1</div>
+        <div>
+          <h4>Briefing</h4>
+          <p>Entendemos seu negócio, seu público e o que o site precisa fazer por você.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal style="--i:1">
+        <div class="timeline-num">2</div>
+        <div>
+          <h4>Protótipo</h4>
+          <p>Apresentamos o layout antes de programar — você aprova o visual com calma.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal style="--i:2">
+        <div class="timeline-num">3</div>
+        <div>
+          <h4>Desenvolvimento</h4>
+          <p>Construímos o site com código limpo, testado em diferentes dispositivos e navegadores.</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-reveal style="--i:3">
+        <div class="timeline-num">4</div>
+        <div>
+          <h4>Lançamento</h4>
+          <p>Publicamos, configuramos domínio e e-mail, e te ensinamos a atualizar o conteúdo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="projects" id="projetos">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">/// projetos</span>
+      <h2>Alguns sites que já colocamos no ar.</h2>
+    </div>
+
+    <div class="project-grid project-grid-2">
+
+      <article class="project-card" data-reveal style="--i:0">
+        <div class="project-preview preview-nail">
+          <div class="pp-nav"></div>
+          <div class="pp-hero"></div>
+          <div class="pp-row"><div></div><div></div><div></div></div>
+        </div>
+        <div class="project-info">
+          <h3>Flávia Souza Nail Designer</h3>
+          <p>Landing page para estúdio de manicure, com apresentação dos serviços e canal direto de agendamento.</p>
+          <div class="project-tags"><span>Landing page</span><span>Beleza &amp; Estética</span></div>
+          <div class="project-links">
+            <a href="https://landing-page-manicure-eight.vercel.app/" target="_blank" rel="noopener">Ver site →</a>
+            <a href="https://www.instagram.com/flaviasouza.nail" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" data-reveal style="--i:1">
+        <div class="project-preview preview-portfolio">
+          <div class="pp-nav"></div>
+          <div class="pp-split"><div></div><div></div></div>
+          <div class="pp-row"><div></div><div></div></div>
+        </div>
+        <div class="project-info">
+          <h3>Portfólio — Desenvolvimento Front-end</h3>
+          <p>Site pessoal para reunir projetos, habilidades e experiência em desenvolvimento front-end.</p>
+          <div class="project-tags"><span>Portfólio</span><span>Front-end</span></div>
+          <div class="project-links">
+            <a href="https://portfolio-front-end-nine-chi.vercel.app/" target="_blank" rel="noopener">Ver site →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="testimonials" id="depoimentos">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">/// depoimentos</span>
+      <h2>Quem já lançou o site, conta.</h2>
+    </div>
+
+    <div class="testimonial-track" data-reveal>
+      <blockquote class="testimonial">
+        <p>"Em menos de 10 dias tínhamos um site novo no ar. Os clientes começaram a chegar direto pelo Google."</p>
+        <footer><strong>Renata Alves</strong><span>Marcenaria Raiz</span></footer>
+      </blockquote>
+      <blockquote class="testimonial">
+        <p>"O agendamento pelo WhatsApp integrado ao site mudou completamente nosso atendimento na clínica."</p>
+        <footer><strong>Dr. Paulo Vitta</strong><span>Clínica Vitta Odonto</span></footer>
+      </blockquote>
+      <blockquote class="testimonial">
+        <p>"Time atencioso do início ao fim. Explicaram cada etapa e entregaram exatamente o combinado."</p>
+        <footer><strong>Igor Souza</strong><span>Terra Café</span></footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">/// perguntas frequentes</span>
+      <h2>Ainda com dúvidas?</h2>
+    </div>
+
+    <div class="faq-list" data-reveal>
+      <div class="faq-item">
+        <button class="faq-question">Quanto tempo leva para o site ficar pronto? <span>+</span></button>
+        <div class="faq-answer"><p>Sites institucionais simples ficam prontos em cerca de 7 dias úteis. Projetos com e-commerce ou funcionalidades específicas levam de 2 a 4 semanas, dependendo do escopo.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Eu consigo editar o conteúdo depois? <span>+</span></button>
+        <div class="faq-answer"><p>Sim. Entregamos um painel simples para trocar textos e imagens, além de um vídeo curto explicando como usar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">O site funciona bem no celular? <span>+</span></button>
+        <div class="faq-answer"><p>Todo projeto é responsivo por padrão — testamos em celular, tablet e desktop antes da entrega.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Vocês cuidam do domínio e hospedagem?</button>
+        <div class="faq-answer"><p>Sim, ajudamos a registrar o domínio e configurar a hospedagem, e explicamos cada custo com transparência.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Como funciona o suporte após o lançamento? <span>+</span></button>
+        <div class="faq-answer"><p>Oferecemos planos de manutenção mensal com atualizações, backups e pequenas alterações de conteúdo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" data-reveal>
+    <h2>Pronto para colocar seu site no ar?</h2>
+    <p>Chame a gente no WhatsApp e receba uma proposta em até 24h.</p>
+    <a href="https://wa.me/5511958561282" target="_blank" class="btn btn-primary btn-lg">Falar com um especialista →</a>
+  </section>
+
+</main>
 
 <!-- FOOTER -->
-  <footer class="footer">
+<footer class="footer">
+  <div class="footer-container">
 
-    <div class="footer-container">
-
-        <div class="footer-logo">
-            <h2>Minha Empresa</h2>
-            <p>Soluções modernas para o seu negócio.</p>
-        </div>
-
-        <div class="footer-links">
-            <h3>Links</h3>
-            <a href="#">Home</a>
-            <a href="#">Sobre</a>
-            <a href="#">Serviços</a>
-            <a href="#">Contato</a>
-        </div>
-
-        <div class="footer-contact">
-            <h3>Contato</h3>
-            <p>Email: rhuan.dony@gmail.com</p>
-            <p>Telefone: (11) 95856-1282</p>
-        </div>
+    <div class="footer-logo">
+      <a href="#top" class="logo">
+        <svg width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="32" height="32" rx="9" stroke="#FFC857" stroke-width="2"/>
+          <path d="M9 24V10L17 20L25 10V24" stroke="#FFC857" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>nova<em>.studio</em></span>
+      </a>
+      <p>Sites que colocam o seu negócio no mapa digital.</p>
+      <div class="footer-social">
+        <a href="https://wa.me/5511958561282" target="_blank" aria-label="WhatsApp">WhatsApp</a>
+        <a href="mailto:rhuan.dony@gmail.com" aria-label="E-mail">E-mail</a>
+      </div>
     </div>
 
-    <div class="footer-bottom">
-        <p>© 2026 Minha Empresa. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <h3>Navegação</h3>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#faq">Perguntas</a>
     </div>
 
-  </footer>
+    <div class="footer-links">
+      <h3>Serviços</h3>
+      <a href="#servicos">Criação de sites</a>
+      <a href="#servicos">Design de marca</a>
+      <a href="#servicos">E-commerce</a>
+      <a href="#servicos">SEO técnico</a>
+    </div>
 
+    <div class="footer-contact">
+      <h3>Contato</h3>
+      <p>rhuan.dony@gmail.com</p>
+      <p>(11) 95856-1282</p>
+      <a href="https://wa.me/5511958561282" target="_blank" class="btn btn-primary">Fale conosco</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 nova.studio. Todos os direitos reservados.</p>
+    <button id="backToTop" aria-label="Voltar ao topo">↑ Topo</button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
